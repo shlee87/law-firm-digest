@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-29T19:38:23.435Z",
+  "lastUpdated": "2026-12-01T00:31:21.979Z",
   "firms": {
     "cooley": {
       "urls": [
@@ -246,6 +246,8 @@
     },
     "logos": {
       "urls": [
+        "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3099",
+        "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3098",
         "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3038",
         "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3037",
         "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=2964",
@@ -269,11 +271,13 @@
         "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=1444",
         "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=1443"
       ],
-      "lastNewAt": "2026-11-01T15:00:00.000Z",
+      "lastNewAt": "2026-11-30T15:00:00.000Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "skadden": {
       "urls": [
+        "https://skadden.com/insights/publications/2026/11/uk-employment-flash-november-2026",
+        "https://skadden.com/insights/publications/2026/11/why-drug-development-disputes-demand-a-different-playbook",
         "https://skadden.com/insights/publications/2026/11/capital-suppliers-and-data",
         "https://skadden.com/insights/publications/2026/11/ai-diffusion-2-bis-introduces-new-export-controls",
         "https://skadden.com/insights/publications/2026/11/financing-the-next-wave-of-aerospace-and-defense",
@@ -422,11 +426,13 @@
         "https://skadden.com/insights/publications/2026/04/federal-ai-policy-threatens-state-ai-laws",
         "https://skadden.com/insights/publications/2026/04/should-boards-be-wary-of-informal-settlements"
       ],
-      "lastNewAt": "2026-11-18T05:00:00.000Z",
+      "lastNewAt": "2026-11-30T05:00:00.000Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "lee-ko": {
       "urls": [
+        "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2341",
+        "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2343",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2340",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2339",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2338",
@@ -505,7 +511,7 @@
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2265",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2264"
       ],
-      "lastNewAt": "2026-11-23T15:00:00.000Z",
+      "lastNewAt": "2026-11-26T15:00:00.000Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "yoon-yang": {
@@ -657,6 +663,9 @@
     },
     "latham": {
       "urls": [
+        "https://globalelr.com/2026/11/uk-and-eu-agree-to-link-emissions-trading-systems",
+        "https://globalfinregblog.com/2026/11/fca-finalises-changes-to-client-categorisation-rules",
+        "https://lw.com/en/insights/defense-industry-dialogue-2026",
         "https://lw.com/en/insights/ninth-circuit-halts-sb-261-and-scope-3-reporting-scope-1-and-2-reporting-remains",
         "https://lw.com/en/insights/president-trump-issues-executive-order-protecting-the-executive-privileges",
         "https://lw.com/en/admin/upload/SiteAttachments/Reformdiskussion-um-%C3%9Cbernahmerecht.pdf",
@@ -920,7 +929,7 @@
         "https://lathamreg.com/2026/03/ftc-reverts-to-old-hsr-form-after-fifth-circuit-denial-of-ftc-stay-motion",
         "https://globalfinregblog.com/2026/03/financial-ombudsman-service-reset-key-reforms-on-the-horizon"
       ],
-      "lastNewAt": "2026-11-25T20:46:48.433Z",
+      "lastNewAt": "2026-12-01T00:31:21.979Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "kim-chang": {

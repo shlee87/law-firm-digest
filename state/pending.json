@@ -53,6 +53,70 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-11-27T20:23:37.692Z"
+    },
+    {
+      "firmId": "logos",
+      "title": "법무법인(유)로고스 노동법센터 뉴스레터 11월호",
+      "url": "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3099",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유)로고스 노동법센터 뉴스레터 11월호",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
+    },
+    {
+      "firmId": "logos",
+      "title": "법무법인(유)로고스 뉴스레터 2026년 11월호",
+      "url": "https://lawlogos.com/sub/news/newsletter_view.asp?b_idx=3098",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유)로고스 뉴스레터 2026년 11월호",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "UK Employment Flash November 2026 – Trade Union Reforms",
+      "url": "https://skadden.com/insights/publications/2026/11/uk-employment-flash-november-2026",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "영국 고용권리법 2025(ERA 2025)에 따른 노동조합 개혁이 2026년 10월 30일부터 대부분 발효되어, 노동조합의 사업장 접근권, 인정 요건, 쟁의 행위 절차 등이 크게 변경되었습니다. 이는 서비스, 숙박, 소매, 기술 기업 등 전통적으로 노조 조직률이 낮았던 민간 부문에 상당한 영향을 미칠 것이며, 고용주들은 더 이상 낮은 노조 참여를 당연시할 수 없게 되었습니다. 고용주들은 새로운 접근 조건을 향후 노조 관계의 기준으로 삼고, 표준화된 대응 및 사업장별 접근 프로토콜을 준비하며, 접근 및 인정 합의를 선제적으로 마련해야 합니다. 또한, 2027년 1월 1일부터 모든 근로자에게 노동조합 가입 권리를 의무적으로 알려야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
+    },
+    {
+      "firmId": "lee-ko",
+      "title": "『광장 국제통상연구원』 미국 첨단반도체 원격접근 통제 시행 - Issue Brief, 2026",
+      "url": "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2341",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "미국 상무부(BIS)가 첨단반도체 원격접근 통제 규칙을 시행하여, 칩 자체를 넘어 중국 등 우려국 기업에 제공되는 연산력(총 TPP 1,200만 초과)까지 통제하며, 동남아 4개국 및 브라질로의 첨단 칩 반입에도 허가를 요구합니다. 국내외 데이터센터 및 GPU 임대 사업자, 동남아 진출 IT서비스 기업, 서버/반도체 공급망 기업 등 광범위한 한국 기업이 영향을 받습니다. 기업들은 고객의 최종 모회사 확인(KYC), 연산력 배분 기록, 동남아 사업 시 허가 심사 기간 반영, 과거 거래 점검 및 필요시 자발적 신고 등 강화된 컴플라이언스 의무에 대비해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "UK and EU Agree to Link Emissions Trading Systems",
+      "url": "https://globalelr.com/2026/11/uk-and-eu-agree-to-link-emissions-trading-systems",
+      "language": "en",
+      "summary_ko": "영국과 EU가 배출권 거래 시스템(UK ETS 및 EU ETS) 연동에 합의하여, 2028년 1월 1일부터 양측의 배출권이 상호 호환 가능해집니다. 이 합의는 상호 탄소국경조정메커니즘(CBAM) 면제를 가능하게 하여, 전력 생산, 산업, 해운, 항공 등 관련 부문 기업들의 무역 비용을 절감할 것으로 예상됩니다. 또한, 세계 최대 규모의 연동 탄소 시장이 형성되어 UK ETS 참여자들은 더 크고 안정적인 시장에 접근하게 되며, 영국 탄소 가격 상승 및 헤징 전략 변화 등 시장 역학에 영향을 미칠 것입니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "FCA Finalises Changes to Client Categorisation Rules",
+      "url": "https://globalfinregblog.com/2026/11/fca-finalises-changes-to-client-categorisation-rules",
+      "language": "en",
+      "summary_ko": "영국 금융감독청(FCA)이 고객을 '선택적 전문 투자자(elective professional)'로 분류하는 새로운 규칙을 확정하고 2026년 12월 1일부터 시행합니다. 이 새로운 프레임워크는 고객의 서면 요청, 자산 또는 전문성 평가, 소비자 의무(Consumer Duty)에 부합하는 적합성 확인, 그리고 서명된 동의를 필수로 합니다. 금융 회사들은 고객 온보딩 절차를 업데이트하고, 2028년 5월 31일까지 기존 선택적 전문 투자자들을 재평가해야 합니다. 특히, 1천만 파운드 이상의 순 투자 가능 자산을 가진 고객은 전문성 평가 없이 분류될 수 있습니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-01T00:29:11.940Z"
     }
   ]
 }
