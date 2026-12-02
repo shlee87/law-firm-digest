@@ -1,5 +1,102 @@
 {
   "version": 1,
   "windowStart": "2026-12-01T03:39:34.488Z",
-  "items": []
+  "items": [
+    {
+      "firmId": "clifford-chance",
+      "title": "International Regulatory Update 23 – 27 November 2026",
+      "url": "https://cliffordchance.com/briefings/2026/12/international-regulatory-update-23-27-november-2026.html",
+      "publishedAt": "2026-12-01T10:14:49.000Z",
+      "language": "en",
+      "summary_ko": "International Regulatory Update 23 – 27 November 2026",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, 법률 노하우를 AI로 잇는 자체 지식 AI ‘BKL 프리즘’ 정식 오픈",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6629&lang=ko",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인 태평양은 자체 지식 AI 플랫폼 'BKL 프리즘'을 정식 오픈하여 수십 년간 축적된 법률 지식과 실무 데이터를 자연어로 검색·활용할 수 있는 체계를 구축했습니다. 국내 로펌 최초로 AI 기반 레이블링과 온톨로지를 적용해 지능형 검색을 구현하고 기존 AI 도구와 상호 보완적으로 운영합니다. 법률사무소와 기업 법무팀은 내부 지식자산의 활용도를 높이고 전문분야 간 협업을 강화하는 데 참고해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, ‘AI 특례 제도와 유출 사고 대응’ 세미나 개최",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6627&lang=ko",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "태평양, ‘AI 특례 제도와 유출 사고 대응’ 세미나 개최",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, 2026 한국경제 ’최우수 로펌’·‘베스트 로이어’ 8인 선정",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6631&lang=ko",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "태평양, 2026 한국경제 ’최우수 로펌’·‘베스트 로이어’ 8인 선정",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, 2026 중앙일보 ‘베스트 변호사’ 6인 선정",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6630&lang=ko",
+      "publishedAt": "2026-11-16T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "태평양, 2026 중앙일보 ‘베스트 변호사’ 6인 선정",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "lee-ko",
+      "title": "법무부, 「전자주주총회의 원활한 개최 및 운영을 위한 가이드라인」 발표",
+      "url": "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2342",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무부가 2027년 개정 상법 시행에 앞서 상장회사의 전자주주총회 원활한 운영을 위한 가이드라인을 발표함. 자산총액 2조 원 이상 상장회사 등 의무 개최 대상 기업과 관련 주주 및 이사진에게 영향을 미침. 기업은 사전 준비 단계에서 정관 및 운영 규정 정비, 관리기관 위탁계약 체결, 통신 장애 대책과 소집 통지 양식을 철저히 마련해야 함.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "그린워싱 기준은 하나로, 제재는 여전히 둘",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15378",
+      "language": "ko",
+      "summary_ko": "공정거래위원회와 기후에너지환경부가 2026년 11월 30일 「환경성 표시·광고 가이드라인」을 공동 공개하여 분산되어 있던 판단기준을 하나로 정비했습니다. 기업 및 제조업·유통업·서비스업 등 모든 업종이 대상이며, 탄소중립·인증마크 등 13개 유형별 기준에 맞춰 현행 표시·광고를 재점검하고 15일 이내 실증자료 제출에 대비한 관리체계를 구축해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "보건의료데이터 가이드라인 전부개정",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15363",
+      "language": "ko",
+      "summary_ko": "보건복지부가 「보건의료데이터 활용 가이드라인」을 전부개정(6차)하여 위험도 기반 가명정보 심의 간소화, 가명처리 외부 위탁 허용, 생성형 AI(LLM) 활용 기준(국내 서버 위치 및 학습 차단)을 신설했습니다. 의료기관, 제약·바이오 기업, 헬스케어 및 AI 서비스 공급자 등에게 적용됩니다. 의료기관은 내부 LLM 이용 실태와 DRB 규정을 정비하고, 관련 기업은 국내 서버 충족 여부 및 위탁계약·보안 체계를 점검해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "DOJ and HHS's New Healthcare Self-Disclosure Landscape",
+      "url": "https://sites.lwcommunicate.com/38/17866/landing-pages/rsvp-form-(blank-generic).asp",
+      "language": "en",
+      "summary_ko": "DOJ and HHS's New Healthcare Self-Disclosure Landscape",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-02T09:35:23.864Z"
+    }
+  ]
 }
