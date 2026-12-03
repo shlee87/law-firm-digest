@@ -97,6 +97,27 @@
       "summaryConfidence": "low",
       "summaryModel": "skipped",
       "summarizedAt": "2026-12-02T09:35:23.864Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "Market Access and Insurance Investment in Japan",
+      "url": "https://skadden.com/insights/publications/2026/12/market-access-and-insurance-investment-in-japan",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "일본 금융청(JFSA)이 도입한 경제가치 기반 지급여력제도(ESR)와 개정된 감독 가이드라인은 일본 보험시장의 자산 부채 관리(ALM)와 자본 적정성 평가 방식에 큰 변화를 예고하고 있습니다. 전통적 일본 보험사들은 자산·부채 불일치 해소를 위해 재보험을 활용한 자본 관리와 글로벌 사모펀드 및 자산운용사와의 협력을 모색하고 있습니다. 실무적으로는 형식적인 계약을 넘어선 진정한 위험 이전, 경제적 실질, 그리고 리캡처(재취득) 시나리오 등을 포함한 엄격한 규제 준수와 거버넌스 체계 확립이 요구됩니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-03T13:57:59.156Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Trump Administration Signals Renewed Focus on Foreign Funding of Universities",
+      "url": "https://lathamreg.com/2026/12/trump-administration-signals-renewed-focus-on-foreign-funding-of-universities",
+      "language": "en",
+      "summary_ko": "미국 교육부와 국무부는 대학들이 미국 정부의 제재 대상에 오른 해외 기관의 연구 자금 유입을 엄격히 감사 및 모니터링할 것을 촉구하는 서한을 발송했습니다. 이는 고등교육법 제117조 준수 강화 및 행정명령에 따른 것으로, 허위 신고 시 허위청구금지법(False Claims Act)에 따른 중대 민사상 책임 및 징벌적 손해배상 리스크가 발생할 수 있습니다. 대상 대학 및 연구 기관은 기존 자금 출처를 제재 명단과 대조하여 스크리닝하고 내부 컴플라이언스 프로그램을 점검해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-03T13:57:59.156Z"
     }
   ]
 }
