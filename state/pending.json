@@ -118,6 +118,58 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-03T13:57:59.156Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "Another Piece of the Reform Puzzle: UK’s FCA Launches Review of Disclosure Guidance and Transparency Rules",
+      "url": "https://skadden.com/insights/publications/2026/12/another-piece-of-the-reform-puzzle",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "영국 금융행동청(FCA)은 상장기업의 지속적 공시 의무를 규정하는 정보공개·투명성 규칙(DTR)에 대한 전면적인 검토에 착수하고 의견 수렴을 개시했습니다. 이번 개편 검토는 반기 보고 완화, 주요 주주 통지 간소화, 해외 발행사 규제 합리화 등을 목표로 하며, 영국 시장에 증권을 상장한 발행사와 투자자에게 직접적인 영향을 미칩니다. 시장 참여자들은 현행 규정상의 마찰 지점이나 불확실성을 식별하여 2027년 1월 12일 마감 전 의견을 제출할 필요가 있습니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-04T19:57:56.422Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "전환금융 모범규준 시행에 따른 금융회사의 대응 포인트",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15390",
+      "language": "ko",
+      "summary_ko": "금융위원회가 발표한 '전환금융 모범규준' 시행에 따라 은행, 금융투자, 보험 등 전환금융 취급 금융회사는 최소 분기 단위의 사후관리, 전환기여도 및 회피배출량 등의 성과지표 관리체계를 구축해야 합니다. 금융회사는 공급 규모 중심의 평가에서 벗어나 차주의 실제 탄소 감축 이행 여부를 점검하고, 이행 미흡 시 일반금융 재분류 및 혜택 축소 조치를 여신약정서에 반영해야 합니다. 향후 기후공시(2028년) 및 금융배출량 공시(2031년)에 대비해 고객 발굴부터 심사·사후관리·성과 지표 산출에 이르는 전사적 내부통제 및 내규를 정비해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-04T19:57:56.422Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "'주가누르기 방지법' 국회 본회의 통과: 주요 내용과 기업·주주의 준비사항",
+      "url": "https://barunlaw.com/letter/58717",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "'주가누르기 방지법' 국회 본회의 통과: 주요 내용과 기업·주주의 준비사항",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-04T19:57:56.422Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "The Growth Rocketship: Fueling Growth With Trinity Capital",
+      "url": "https://lw.com/en/insights/the-growth-rocketship-fueling-growth-with-trinity-capital",
+      "language": "en",
+      "summary_ko": "라섬앤왓킨스는 트리니티 캐피털의 CEO 카일 브라운을 초청하여 피닉스에서의 사모신용(private credit) 시장 발전, GPU 자금 조달, AI 기반 거시경제 트렌드에 대해 논의하는 팟캐스트 에피소드를 공개했습니다. 본 에피소드는 성장 기업, 대체투자 운용사 및 관련 투자자들을 대상으로 테크 대출, 장비 금융 등 5개 대출 섹터에서의 투자 기회와 리스크를 다룹니다. 관련 업계 종사자들은 AI 및 인프라 부문의 투자 전략 수립 시 본 팟캐스트에서 논의된 시장 평가와 기회 요소를 참고할 필요가 있습니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-04T19:57:56.422Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Recent Developments for UK PLCs — December 2026",
+      "url": "https://lw.com/en/insights/recent-developments-for-uk-plcs-december-2026",
+      "language": "en",
+      "summary_ko": "영국 투자협회(IA)가 2027년 임원 보수 원칙을 유지하며 보수 위원회와 기업들의 실질적 이행을 강조한 가운데, 영국 금융감독청(FCA)은 DTR(공시 및 투명성 규칙) 전면 개정 검토와 AI 활용 실태 조사 등을 발표했습니다. 또한 재무보고위원회(FRC)는 2024년 기업지배구조 코드에 따른 실질적 성과 중심의 공시 강화를 촉구했습니다. 영국의 상장회사 및 이사회, 법률 자문사들은 개정되는 공시 규제와 AI 활용 가이드라인을 준수하고 지배구조 공시의 실효성을 제고해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-04T19:57:56.422Z"
     }
   ]
 }
