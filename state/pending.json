@@ -170,6 +170,16 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-04T19:57:56.422Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Five Questions With Latham & Watkins Tax Partner Steven Johnson",
+      "url": "https://news.bloombergtax.com/product/tax/bloombergtaxnews/exp/eyJpZCI6IjAwMDAwMWEyLTEzY2UtZDkxMy1hZmU2LWZiZGUxZTU2MDAwMSIsImN0eHQiOiJUSU5XIiwidXVpZCI6IndyYTZpZGw1eG9KM3lMTU80QzdCOWc9PVZxVjJlOVpmeVdUU1hIVk85MmgveXc9PSIsInRpbWUiOiIxNzk2Mzg2NTUwOTcwIiwic2lnIjoiQ2FOZkRmYUd4dXR1WEk2b09xYzM5c0hCdVRVPSIsInYiOiIxIn0=?channel=tax-insights-and-commentary&emailQueueID=c0122392-1a5b-8b0e-45fc-ac352fd6ebc8&senderID=50605448",
+      "language": "en",
+      "summary_ko": "Five Questions With Latham & Watkins Tax Partner Steven Johnson",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-05T19:36:58.394Z"
     }
   ]
 }
