@@ -180,6 +180,83 @@
       "summaryConfidence": "low",
       "summaryModel": "skipped",
       "summarizedAt": "2026-12-05T19:36:58.394Z"
+    },
+    {
+      "firmId": "clifford-chance",
+      "title": "International Regulatory Update 30 November – 4 December 2026",
+      "url": "https://cliffordchance.com/briefings/2026/12/international-regulatory-update-30-november-4-december-2026.html",
+      "publishedAt": "2026-12-07T17:32:49.000Z",
+      "language": "en",
+      "summary_ko": "International Regulatory Update 30 November – 4 December 2026",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "'주가누르기 방지법' 국회 본회의 통과: 주요 내용과 기업·주주의 준비사항",
+      "url": "https://barunlaw.com/letter/20261204/legal_brief20261204.html",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "'주가누르기 방지법' 국회 본회의 통과: 주요 내용과 기업·주주의 준비사항",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "법무법인(유한) 바른 뉴스레터 - 제162호 (2026.11)",
+      "url": "https://barunlaw.com/letter/162/newsletter162.html",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유한) 바른 뉴스레터 - 제162호 (2026.11)",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "법무법인(유한) 바른 뉴스레터 - 제161호 (2026.10)",
+      "url": "https://barunlaw.com/letter/161/newsletter161.html",
+      "publishedAt": "2026-10-18T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유한) 바른 뉴스레터 - 제161호 (2026.10)",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "가맹점사업자단체 협의의무, 쟁점과 대응 과제",
+      "url": "https://barunlaw.com/letter/20260930/legal_brief20260930.html",
+      "publishedAt": "2026-09-29T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "가맹점사업자단체 협의의무, 쟁점과 대응 과제",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "법무법인(유한) 바른 뉴스레터 - 제160호 (2026.09)",
+      "url": "https://barunlaw.com/letter/160/newsletter160.html",
+      "publishedAt": "2026-09-13T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유한) 바른 뉴스레터 - 제160호 (2026.09)",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "AI 개발을 위한 개인정보 활용 특례 신설「개인정보 보호법」개정안 국회 본회의 통과",
+      "url": "https://barunlaw.com/letter/20260901/legal_brief20260901.html",
+      "publishedAt": "2026-08-31T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "AI 개발을 위한 개인정보 활용 특례 신설「개인정보 보호법」개정안 국회 본회의 통과",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-08T00:52:55.810Z"
     }
   ]
 }
