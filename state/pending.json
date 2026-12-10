@@ -22,6 +22,115 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-08T22:41:29.010Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "Data Center Fallout? Time-Tested Legal Frameworks Can Mitigate Risk",
+      "url": "https://skadden.com/insights/publications/2026/12/the-informed-board/data-center-fallout",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "AI 데이터센터의 급격한 확장에 따른 복잡한 자금조달 구조, 인허가 지연, 전력 및 용수 등 자원 경쟁 리스크는 과거 에너지 및 인프라 부문의 법적 프레임워크와 유사합니다. 데이터센터 개발, 금융, 공급망에 관여하는 기업과 투자자는 연쇄 채무 불이행 가능성과 규제 변화에 대비해야 합니다. 기업 이사회는 기존 에너지·건설 경험을 활용하고, 자본 구조를 점검하며, 계약상 리스크 배분을 재검토해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "Onboarding New Directors: Best Practices Gleaned From Experience",
+      "url": "https://skadden.com/insights/publications/2026/12/the-informed-board/onboarding-new-directors",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "본 아티클은 신임 이사의 성공적인 온보딩을 위한 실무적 모범 사례를 다루고 있습니다. 기업의 일반 법률고문(GC)과 경영진은 형식적인 오리엔테이션을 넘어 기업의 장기 전략, 과거 주요 현안, 그리고 경영진과의 비공식적 소통 기회를 제공해야 합니다. 이를 통해 신임 이사가 이사회에 빠르게 적응하고 충실한 의무를 다할 수 있도록 지원해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "AI 특례 세부 기준을 구체화한 개인정보 보호법 시행령 개정안 입법예고",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36145&sch_section=4",
+      "publishedAt": "2026-11-24T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "개인정보보호위원회는 AI 기술 개발 시 적법하게 수집한 개인정보를 이용할 수 있는 '개인정보 보호법' 특례의 세부 기준과 절차를 담은 시행령 일부개정령안을 입법예고했습니다. 본 개정안은 AI 개발을 위한 안전장치 기준, 사전 위험요인평가 대상, 심의·의결 기준 및 사후 관리·감독체계를 구체화하고 있습니다. AI 기술 및 서비스 개발을 추진하는 기업은 위험요인평가 대상 해당 여부를 검토하고 강화된 안전조치 이행 체계를 사전에 마련해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "공정위, 해외 전자상거래 사업자의 국내대리인 지정·운영 기준 구체화 등 국내대리인 가이드라인 발표",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36091&sch_section=4",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "공정거래위원회가 2027년 1월 시행되는 전자상거래법상 국내대리인 지정 제도의 구체적 기준과 운영 방법을 담은 가이드라인을 배포함. 일정 매출액, 이용자 수 등을 충족하는 해외 통신판매업자 및 중개업자가 대상이며, 한국어 응대 체계 및 신속한 연락 수단 확보 의무가 부여됨. 대상 해외 사업자는 시행일 전까지 지정 여부를 점검하고 실질적인 소비자 응대 시스템을 구축해야 함.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "‘금융회사 지배구조 개선방안’ 마련",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36087&sch_section=4",
+      "publishedAt": "2026-11-16T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "금융당국이 경영승계 시 현 CEO의 관여를 차단하고 이사회 및 임추위 기능을 강화하는 '금융회사 지배구조 개선방안'을 발표했습니다. 이번 개선방안은 은행지주 CEO 연임 견제, 기관투자자 주주활동 활성화, 성과보수체계 합리화 등 4개 분야 25개 과제로 구성됩니다. 금융회사들은 하반기 지배구조법 개정안 입법 추진에 대비하여 임원후보추천 절차와 성과보수 공시 등 관련 지배구조 체계를 점검해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "정부출연기관에서 지급하는 연구수당의 임금성을 부정한 대법원 판결",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36070&sch_section=4",
+      "publishedAt": "2026-11-12T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "국가연구개발사업 표준협약에 계상되지 않은 정부출연연구기관의 연구수당이 임금에 해당하는지가 쟁점이 된 사건에서, 대법원은 지급의무와 근로의 대가성이 모두 부정되어 임금에 해당하지 않는다고 최초로 판시하며 원심판결을 파기·환송함. 정부출연연구기관, 대학 산학협력단 및 국가연구개발사업 참여 기업. 취업규칙, 급여규정, 단체협약 등이 각종 수당의 지급의무를 명확히 규정하고 있는지, 수당의 발생 및 지급조건이 어떤 사정들과 결부되어 있는지 면밀히 확인하고 관리해야 함.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양 김준우·한창완·김우재·노주영 변호사, 론스타·쉰들러 ISDS 승소 공로 정부 포상 수상",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6635&lang=ko",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인 태평양의 김준우·한창완·김우재·노주영 변호사가 론스타 및 쉰들러 ISDS(국제투자분쟁) 사건에서 대한민국 정부를 대리해 승소를 이끌어낸 공로로 각각 정부 포상을 수상했습니다. 이는 금융·조세·공정거래 등 고난도 국제분쟁 분야에서 태평양의 장기간 축적된 역량과 국가적 기여를 인정받은 결과입니다. 대형 국제중재 및 투자자-국가 간 소송을 수행하는 기업 및 정부 기관은 유사 분쟁 발생 시 전문 로펌과의 긴밀한 협업 체계 구축과 장기적 대응 전략 마련에 참고해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, ‘2027 전자주주총회, 어떻게 준비할 것인가?’ 세미나 개최",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6634&lang=ko",
+      "publishedAt": "2026-12-07T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인 태평양은 2027년부터 자산총액 2조 원 이상 상장회사의 전자주주총회 개최 의무화에 대비해 가이드라인과 운영 실무를 다루는 세미나를 개최했습니다. 해당 상장회사 및 관련 기업들을 대상으로 하며, 제도 도입 취지, 시스템 운영 방안 및 단계별 법적 쟁점과 절차적 적법성 확보를 위한 대응 방안을 논의했습니다. 기업들은 안정적인 시스템 구축과 함께 총회 진행 전반의 절차적 적법성을 점검하여 법적 분쟁을 예방해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "lee-ko",
+      "title": "2026년 중국 신규 시행 법령 업데이트(3)",
+      "url": "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2345",
+      "publishedAt": "2026-12-03T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "중국이 2026년 하반기 소형 개인정보처리자 보호 간소화, AI 분쟁 심리 지침, 출입국 관리 및 대외투자 관리와 관련된 다수의 신설 법령과 사법 문건을 시행하였습니다. 중국에 진출한 한국 기업 및 투자자는 개인정보 처리 규모별 맞춤형 컴플라이언스 구축, AI 학습 데이터 및 초청장 진실성 관리, 대외투자 승인·신고 및 보고 절차 준수에 주의해야 합니다. 관련 규정 위반 시 행정처벌 및 제재가 부과될 수 있으므로 전반적인 내부 통제 체계를 재점검할 필요가 있습니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Preparing for a Potential Government Shutdown: Practical Steps for Federal Contractors",
+      "url": "https://lw.com/en/insights/preparing-for-a-potential-government-shutdown-practical-steps-for-federal-contractors",
+      "language": "en",
+      "summary_ko": "Latham & Watkins 환경·토지·자원 프랙티스는 2026년 미국 양당의 경제 및 일자리법(BAAJA)이 에너지 및 인프라 프로젝트의 인허가 및 소송 절차에 미치는 영향을 분석하는 웨비나를 개최합니다. 에너지 및 인프라 기업, 투자자, 관련 법률 전문가들이 주요 영향 대상입니다. 새로운 규제 환경 변화에 대응하기 위한 실무적 시사점을 파악하고 소송 리스크를 점검해야 합니다.",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-10T01:50:08.922Z"
     }
   ]
 }
