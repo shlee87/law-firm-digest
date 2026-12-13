@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-11T04:54:10.665Z",
+  "lastUpdated": "2026-12-13T03:25:43.747Z",
   "firms": {
     "cooley": {
       "urls": [
@@ -278,6 +278,7 @@
     },
     "skadden": {
       "urls": [
+        "https://skadden.com/insights/publications/2026/12/pra-and-fca-finalise-reforms-to-uk-securitisation-framework",
         "https://skadden.com/insights/publications/2026/12/the-informed-board/data-center-fallout",
         "https://skadden.com/insights/publications/2026/12/the-informed-board/onboarding-new-directors",
         "https://skadden.com/insights/publications/2026/12/the-informed-board/ai-in-the-boardroom",
@@ -694,6 +695,9 @@
     },
     "latham": {
       "urls": [
+        "https://globalelr.com/2026/12/california-ab-1305-annual-voluntary-carbon-market-disclosures",
+        "https://lw.com/en/insights/eu-sustainability-state-of-play-sustainability-regulation-in-eu-digital-infrastructure",
+        "https://globalelr.com/2026/12/california-ab-1305-annual-voluntary-carbon-market-disclosures",
         "https://lw.com/en/insights/where-the-us-stands-on-carbon-pricing",
         "https://lw.com/en/admin/upload/SiteAttachments/The-SEC-Under-Chairman-Atkins-Deregulatory-Recalibration-and-Its-Implications-for-Investment-Advisers.pdf",
         "https://lw.com/en/insights/france-publishes-its-first-economic-security-doctrine",
