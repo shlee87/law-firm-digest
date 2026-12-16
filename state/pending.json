@@ -54,6 +54,50 @@
       "summaryConfidence": "low",
       "summaryModel": "skipped",
       "summarizedAt": "2026-12-16T05:17:50.566Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
+      "url": "https://skadden.com/insights/publications/2026/12/secs-exec-pay-proposal-trades-routine-for-flexibility",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "미국 증권거래위원회(SEC)는 2026년 11월 13일 Regulation S-K의 Item 402 및 관련 규정 개정안을 제안하여 2006년 이후 가장 큰 규모의 임원 보수 공시 개편을 추진하고 있습니다. 이번 개정안은 기존의 획일적인 공시 제도를 원칙 중심의 중요성(materiality) 기반 프레임워크로 대체하여 기업들이 자사의 중요한 사실과 상황에 맞춰 공시를 유연하게 조정할 수 있도록 합니다. 상장기업 및 투자자들은 새로운 원칙 중심의 공시 기준에 발맞추어 중요성 판단 기준을 재정립하고 적절한 보수 공시 전략을 마련해야 합니다.",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-16T20:29:36.385Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "법무법인(유한) 바른 뉴스레터 - 제163호 (2026.12)",
+      "url": "https://barunlaw.com/letter/163/newsletter163.html",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인(유한) 바른 뉴스레터 - 제163호 (2026.12)",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-16T20:29:36.385Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "[Legal Update] 2026년 11월 주요 시행법령",
+      "url": "https://blog.naver.com/barunlaw7/224474529527",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "[Legal Update] 2026년 11월 주요 시행법령",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-16T20:29:36.385Z"
+    },
+    {
+      "firmId": "barun",
+      "title": "[커버스토리] 개정 형사소송법 시행, 기업의 수사 대응은 어떻게 달라지나",
+      "url": "https://blog.naver.com/barunlaw7/224475371928",
+      "publishedAt": "2026-11-17T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "[커버스토리] 개정 형사소송법 시행, 기업의 수사 대응은 어떻게 달라지나",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-16T20:29:36.385Z"
     }
   ]
 }
