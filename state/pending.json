@@ -98,6 +98,71 @@
       "summaryConfidence": "low",
       "summaryModel": "skipped",
       "summarizedAt": "2026-12-16T20:29:36.385Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "인력확보형 거래(Acqui-hire)의 기업결합 신고요건 담은 개정 신고요령 시행",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36182&sch_section=4",
+      "publishedAt": "2026-11-29T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "공정거래위원회가 인력확보형 거래(Acqui-hire)를 기업결합 신고·심사 대상으로 명확히 하는 ‘기업결합의 신고요령’ 개정안을 확정하여 2026년 11월 30일부터 시행합니다. AI·소프트웨어 등 인력과 기술이 핵심인 산업의 기업, 투자자 및 관련M&A 실무자에 영향을 미칩니다. 거래 설계 시 인력 이전 후 양도회사의 사업 중단 여부, 주주 지급 대가 등을 포함한 양수금액 산정 기준을 검토하고, 인력 과반수의 업무 개시 시점을 고려하여 신고 일정을 조율해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "ISS의 의결권 행사 권고 기준서 개정",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36158&sch_section=4",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "국제 의결권 자문기관인 ISS가 개정 상법과 글로벌 규제 환경을 반영하여 한국 및 글로벌 시장의 의결권 행사 권고 기준서(ISS Benchmark Policy)를 개정하였습니다. 감사위원회 독립성 요건 완화, 이사회 독립성 상향, 충실의무 신설, 집중투표제, 자기주식 처분 및 기후·사이버보안·AI 리스크 감독 기준이 포함되었습니다. 상장회사는 2027년 정기주주총회 및 IR 대응 과정에서 개정된 자문 기준과 규제 동향을 면밀히 검토하고 대비해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "법무부, 전자주주총회 가이드라인 발표",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36157&sch_section=4",
+      "publishedAt": "2026-11-26T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무부가 2027년부터 시행되는 상장회사 전자주주총회 의무화에 대비하여 '전자주주총회의 원활한 개최 및 운영을 위한 가이드라인'을 발표함. 자산총액 2조 원 이상 상장회사 및 자발적 도입 기업을 대상으로 통합 운영규정 마련, 사전신청, 소집통지, 질의·발언 제한, 대리인 출석 및 장애 대책 등을 제시함. 대상 기업은 가이드라인을 참고하여 운영규정 정비와 전산 장애 대응 체계를 구축하고 주주총회 결의취소 소송 리스크에 대비해야 함.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "kim-chang",
+      "title": "‘인공지능 데이터센터 산업 진흥에 관한 특별법’ 시행령·시행규칙 제정안 입법예고",
+      "url": "https://kimchang.com/ko/insights/detail.kc?idx=36256&sch_section=4",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "과기정통부가 ‘인공지능 데이터센터(AIDC) 산업 진흥에 관한 특별법’ 시행령·시행규칙 제정안을 입법예고하며 AIDC의 정의·기준, 3단계 신고 절차, 인허가 일괄처리, 전력계통영향평가 면제(비수도권 계약전력 50MW 이하) 기준을 구체화함. AIDC 사업자, 데이터센터 투자자 및 관련 기업. 사업 추진 시 제정안의 AIDC 요건 충족 여부를 설계도서 단계부터 면밀히 검토하고, 인허가 일괄처리 절차와 신고 의무를 준수해야 함.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양, ‘AI 산업 규제 동향 및 기업 대응 전략’ 세미나 개최",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6640&lang=ko",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인 태평양은 AI 관련 규제 범위 확대에 따라 미국의 수출통제 정책, AI 데이터센터 특별법, 지식재산권, 개인정보 보호 및 결제 관련 법적 쟁점을 다루는 세미나를 개최했습니다. AI 기술을 도입·운영하는 기업들은 계약상 보호장치 재점검, 전력 확보 현황 확인, 서비스 설계 단계의 개인정보 처리 적법성 확보 등이 필요합니다. 기업들은 AI 서비스의 개발부터 상용화, 분쟁 대응까지 전 과정에 걸쳐 종합적인 법적 리스크를 면밀히 검토해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Managing Executive Pay in Uncertain and Volatile Times: Trends and Updates for 2027",
+      "url": "https://sites.lwcommunicate.com/38/17877/landing-pages/rsvp-form-(blank-generic).asp",
+      "language": "en",
+      "summary_ko": "Managing Executive Pay in Uncertain and Volatile Times: Trends and Updates for 2027",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-17T17:22:43.436Z"
     }
   ]
 }
