@@ -163,6 +163,37 @@
       "summaryConfidence": "low",
       "summaryModel": "skipped",
       "summarizedAt": "2026-12-17T17:22:43.436Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "Inside the Courts – December 2026",
+      "url": "https://skadden.com/insights/publications/2026/12/inside-the-courts",
+      "publishedAt": "2026-12-01T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "스캐든(Skadden)의 최신 증권 소송 업데이트는 대형 언어 모델(LLM) 등 인공지능(AI) 트레이딩 모델이 미공개 중요 정보(MNPI)에 접근하여 거래할 때 발생할 수 있는 내부자 거래 규제 및 법적 위험을 분석합니다. 펀드 매니저와 브로커-딜러는 AI가 MNPI에 부적절하게 접근하는 것을 방지하기 위해 합리적인 통제 정책과 절차를 유지해야 할 규제적 의무를 부담합니다. 실무적으로 기업들은 단순한 모델 지시사항을 넘어 데이터 접근 권한 관리, NDA 준수, 엄격한 거버넌스 및 컴플라이언스 통제 장치를 마련해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-18T16:58:56.079Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "FERC: Transmission, Large-Load Development, and Natural Gas Infrastructure",
+      "url": "https://sites.lwcommunicate.com/38/17910/landing-pages/rsvp-form-(blank-generic)---dec-17.asp",
+      "language": "en",
+      "summary_ko": "FERC: Transmission, Large-Load Development, and Natural Gas Infrastructure",
+      "summaryConfidence": "low",
+      "summaryModel": "skipped",
+      "summarizedAt": "2026-12-18T16:58:56.079Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "Europe’s Defense Boom: Why Deals Face Greater Scrutiny",
+      "url": "https://lw.com/en/insights/europe-defense-boom-why-deals-face-greater-scrutiny",
+      "language": "en",
+      "summary_ko": "유럽 방위산업의 투자 및 M&A 급증과 함께 국가안보 우려와 외국인 직접투자(FDI) 심사 등 규제 당국의 감시가 강화되고 있습니다. 본 팟캐스트에서는 레이텀 앤 와킨스(Latham & Watkins) 파트너들이 이러한 규제 환경이 거래 협상, 종결 일정, 리스크 배분에 미치는 영향과 미국 수출 통제의 실무적 대응 방안을 논의합니다. 방산 부문 투자자 및 관련 기업은 까다로워진 승인 절차와 규제 리스크를 면밀히 모니터링해야 합니다.",
+      "summaryConfidence": "medium",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-18T16:58:56.079Z"
     }
   ]
 }
