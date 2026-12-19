@@ -194,6 +194,16 @@
       "summaryConfidence": "medium",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-18T16:58:56.079Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "SEC Proposes Modernizing Investment Adviser Recordkeeping and Establishing Off-Channel Communications Safe Harbor",
+      "url": "https://lw.com/en/insights/sec-proposes-modernizing-investment-adviser-recordkeeping-and-establishing-off-channel-comm",
+      "language": "en",
+      "summary_ko": "미국 증권거래위원회(SEC)가 투자자문사의 기록유지 의무 범위를 좁히고 통신 기술 적용을 완화하는 투자자문사 기록유지 현대화 및 외부 채널 통신 세이프하버(Safe Harbor) 제정안을 제안했습니다. 이번 규제 개선은 규제 대상 기업과 투자자들에게 직접적인 영향을 미칩니다. 대상 기업들은 새로운 세이프하버 기준을 충족하기 위한 통신 및 기록유지 규정 준수 체계를 점검하고 대응 방안을 마련해야 합니다.",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-19T16:07:49.448Z"
     }
   ]
 }
