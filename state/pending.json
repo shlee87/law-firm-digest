@@ -1,5 +1,28 @@
 {
   "version": 1,
   "windowStart": "2026-12-21T21:32:34.718Z",
-  "items": []
+  "items": [
+    {
+      "firmId": "clifford-chance",
+      "title": "International Regulatory Update 14 – 18 December 2026",
+      "url": "https://cliffordchance.com/briefings/2026/12/international-regulatory-update-14-18-december-2026.html",
+      "publishedAt": "2026-12-22T10:28:33.000Z",
+      "language": "en",
+      "summary_ko": "International Regulatory Update 14 – 18 December 2026",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-22T18:24:15.725Z"
+    },
+    {
+      "firmId": "bkl",
+      "title": "태평양 남문기 변호사, ALB Asia Top IP Lawyers 2026 선정",
+      "url": "https://bkl.co.kr/law/insight/informationView.do?infoNo=6642&lang=ko",
+      "publishedAt": "2026-12-20T15:00:00.000Z",
+      "language": "ko",
+      "summary_ko": "법무법인 태평양 남문기 변호사가 아시아 법률 전문 매체 ALB가 선정한 'ALB Asia Top IP Lawyers 2026'에 이름을 올렸습니다. ALB는 지식재산권 분야의 업무 실적, 전문성, 고객 평가 등을 종합해 매년 아시아 지역 우수 IP 변호사를 선정합니다. 지식재산권 분야 법률 서비스 전문성과 역량을 대외적으로 인정받은 사례입니다.",
+      "summaryConfidence": "medium",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-22T18:24:15.725Z"
+    }
+  ]
 }
