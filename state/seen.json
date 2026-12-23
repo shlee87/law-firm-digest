@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-22T18:26:22.369Z",
+  "lastUpdated": "2026-12-23T18:20:18.122Z",
   "firms": {
     "cooley": {
       "urls": [
@@ -280,6 +280,7 @@
     },
     "skadden": {
       "urls": [
+        "https://skadden.com/insights/publications/2026/12/sec-staff-provides-clarity-on-the-application-of-federal-securities-laws",
         "https://skadden.com/insights/publications/2026/12/inside-the-courts",
         "https://skadden.com/insights/publications/2026/12/eiopa-publishes-peer-review-of-reinsurance-supervision",
         "https://skadden.com/insights/publications/2026/12/skaddens-third-annual-texas-energy-conference",
@@ -446,7 +447,7 @@
         "https://skadden.com/insights/publications/2026/04/federal-ai-policy-threatens-state-ai-laws",
         "https://skadden.com/insights/publications/2026/04/should-boards-be-wary-of-informal-settlements"
       ],
-      "lastNewAt": "2026-12-01T05:00:00.000Z",
+      "lastNewAt": "2026-12-18T05:00:00.000Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "lee-ko": {
@@ -542,6 +543,9 @@
     },
     "yoon-yang": {
       "urls": [
+        "https://yoonyang.com/kor/insights/newsletter/15474",
+        "https://yoonyang.com/kor/insights/newsletter/15471",
+        "https://yoonyang.com/kor/insights/newsletter/15470",
         "https://yoonyang.com/kor/insights/newsletter/15467",
         "https://yoonyang.com/kor/insights/newsletter/15460",
         "https://yoonyang.com/kor/insights/newsletter/15459",

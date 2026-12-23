@@ -23,6 +23,17 @@
       "summaryConfidence": "medium",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-22T18:24:15.725Z"
+    },
+    {
+      "firmId": "skadden",
+      "title": "SEC Staff Provides Clarity on the Application of Federal Securities Laws to Onchain Lending Pools",
+      "url": "https://skadden.com/insights/publications/2026/12/sec-staff-provides-clarity-on-the-application-of-federal-securities-laws",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "미국 SEC 기업금융국은 특정 비증권 가상자산을 활용하는 허가 없는 온체인 대출 풀(Lending Pools) 활동이 연방 증권법상 증권의 발행 및 판매에 해당하지 않는다는 입장을 밝혔습니다. 이에 따라 디파이(DeFi) 시장 참여자들과 풀 제공자들은 등록 의무 위반에 따른 SEC 집행 조치 위험을 줄일 수 있게 되었습니다. 다만, 개발자 등의 통제 권한이 참여자의 수익에 미치는 영향 등을 개별적으로 면밀히 검토하고 접근 제어 및 거버넌스 설계를 재점검해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-23T18:18:45.767Z"
     }
   ]
 }
