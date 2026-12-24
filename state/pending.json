@@ -34,6 +34,26 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-23T18:18:45.767Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "2027 경제정책방향 - 빨라진 AI 투자, 무거워진 보안 책임",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15477",
+      "language": "ko",
+      "summary_ko": "정부는 '2027년 경제정책방향'을 통해 AI 데이터센터(AIDC) 특별법 및 개인정보 이용 특례 신설, AI 기본법 개정, 보안 취약점 상시신고 조치제 도입 등을 추진하며 AI·보안 책임을 대폭 강화합니다. AI 및 데이터 활용 기업과 플랫폼·디지털 금융 사업자는 강화된 인허가 요건, 개인정보 심의, 과징금 리스크에 직면하게 됩니다. 기업은 1분기 내 학습 데이터와 보안 취약점을 점검하고, 계약서 내 책임 소재 및 승인 기준을 정비해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-24T17:58:38.957Z"
+    },
+    {
+      "firmId": "latham",
+      "title": "DOL Finalizes Safe Harbor for Selecting 401(k) Investments, Opening a Path for Alternatives",
+      "url": "https://lw.com/en/insights/dol-finalizes-safe-harbor-for-selecting-401k-investments",
+      "language": "en",
+      "summary_ko": "미국 노동부(DOL)가 401(k) 등 확정기여형 퇴직연금의 대체투자 자산 편입을 허용하는 최종 규정(Final Rule)을 확정함에 따라, 수탁자(fiduciary)는 성과, 수수료, 유동성, 가치평가, 벤치마크, 복잡성 등 6개 요소를 바탕으로 한 안전항(safe harbor) 요건을 충족해야 합니다. 동 규정은 사모펀드, 사모신용, 부동산, 인프라 등 대체투자 운용사에게 더 엄격한 실사 자료와 투명성을 요구하며, 타겟데이트펀드(TDF) 등을 통한 연금 시장 접근 기회를 확대합니다. 연금 스폰서와 자산운용사는 강화된 실사 및 이해상충 방지 의무에 대비하고 철저한 투자 결정 과정을 문서화해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-24T17:58:38.957Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-23T18:20:18.122Z",
+  "lastUpdated": "2026-12-24T18:00:23.789Z",
   "firms": {
     "cooley": {
       "urls": [
@@ -452,6 +452,8 @@
     },
     "lee-ko": {
       "urls": [
+        "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2350",
+        "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2349",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2348",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2347",
         "https://leeko.com/leenko/news/newsLetterView.do?lang=KR&newsletterNo=2346",
@@ -543,6 +545,7 @@
     },
     "yoon-yang": {
       "urls": [
+        "https://yoonyang.com/kor/insights/newsletter/15477",
         "https://yoonyang.com/kor/insights/newsletter/15474",
         "https://yoonyang.com/kor/insights/newsletter/15471",
         "https://yoonyang.com/kor/insights/newsletter/15470",
@@ -673,7 +676,7 @@
         "https://yoonyang.com/kor/insights/newsletter/14711",
         "https://yoonyang.com/kor/insights/newsletter/14709"
       ],
-      "lastNewAt": "2026-12-11T04:54:10.665Z",
+      "lastNewAt": "2026-12-24T18:00:23.789Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "barun": {
@@ -719,6 +722,8 @@
     },
     "latham": {
       "urls": [
+        "https://lw.com/en/insights/dol-finalizes-safe-harbor-for-selecting-401k-investments",
+        "https://lw.com/en/insights/private-capital-summit-2026-investing-in-the-age-of-ai-and-disruption",
         "https://lw.com/en/insights/sec-proposes-modernizing-investment-adviser-recordkeeping-and-establishing-off-channel-comm",
         "https://sites.lwcommunicate.com/38/17910/landing-pages/rsvp-form-(blank-generic)---dec-17.asp",
         "https://lw.com/en/insights/europe-defense-boom-why-deals-face-greater-scrutiny",
@@ -1012,7 +1017,7 @@
         "https://lathamreg.com/2026/03/ftc-reverts-to-old-hsr-form-after-fifth-circuit-denial-of-ftc-stay-motion",
         "https://globalfinregblog.com/2026/03/financial-ombudsman-service-reset-key-reforms-on-the-horizon"
       ],
-      "lastNewAt": "2026-12-19T16:09:16.906Z",
+      "lastNewAt": "2026-12-24T18:00:23.789Z",
       "enabledAt": "2026-04-22T02:00:49.321Z"
     },
     "kim-chang": {
