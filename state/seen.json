@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-27T17:34:54.136Z",
+  "lastUpdated": "2026-12-28T21:46:28.986Z",
   "firms": {
     "cooley": {
       "urls": [
@@ -545,6 +545,7 @@
     },
     "yoon-yang": {
       "urls": [
+        "https://yoonyang.com/kor/insights/newsletter/15478",
         "https://yoonyang.com/kor/insights/newsletter/15477",
         "https://yoonyang.com/kor/insights/newsletter/15474",
         "https://yoonyang.com/kor/insights/newsletter/15471",
