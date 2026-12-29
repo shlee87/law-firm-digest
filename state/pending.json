@@ -1,5 +1,27 @@
 {
   "version": 1,
   "windowStart": "2026-12-28T23:14:48.964Z",
-  "items": []
+  "items": [
+    {
+      "firmId": "skadden",
+      "title": "‘Reverse Acquihires’ Must Be Reported Under the HSR Act, According to FTC and DOJ",
+      "url": "https://skadden.com/insights/publications/2026/12/reverse-acquihires-must-be-reported",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "language": "en",
+      "summary_ko": "미국 FTC와 DOJ는 기술 라이선스와 핵심 인력 이전을 결합한 이른바 '역인수(reverse acquihire)' 거래가 반독점법(HSR Act)상 신고 대상인 '자산' 인수에 해당할 수 있다는 공동 정책 성명을 발표했습니다. 전 산업 분야의 기업과 투자자들은 향후 기술 이전과 인재 채용이 결합된 거래를 진행할 때 관련 계약을 종합적으로 평가하여 HSR 신고 의무 여부를 검토해야 합니다. 신고 대상에 해당할 경우 거래 일정에 HSR 심사 기간을 반영하고, 위반 시 제재에 대비해 반독점 전문 변호사의 자문을 구해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-29T19:17:30.215Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "24년간 지급된 경영성과급, 평균임금 아니다",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15499",
+      "language": "ko",
+      "summary_ko": "광주지방법원 목포지원은 24년간 매년 지급된 경영성과급이 영업이익 및 대내외 외부 요인에 연동되고 매년 노사합의로 기준이 확정되었다면 평균임금에 해당하지 않아 퇴직금 산정 기초에 포함될 수 없다고 판결했습니다. 조선업 등 대외 변수에 민감한 업종의 기업은 성과급의 임금성 판단에서 지급 근거의 유무, 노사합의 구조 및 재량권 입증 자료를 철저히 관리해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-29T19:17:30.215Z"
+    }
+  ]
 }
