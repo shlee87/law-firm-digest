@@ -22,6 +22,26 @@
       "summaryConfidence": "high",
       "summaryModel": "gemini-2.5-flash",
       "summarizedAt": "2026-12-29T19:17:30.215Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "2027 기업환경 대전망: 입법·수사·규제·통상 7대 변화",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15511",
+      "language": "ko",
+      "summary_ko": "2027 기업환경 대전망: 입법·수사·규제·통상 7대 변화",
+      "summaryConfidence": "low",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-31T19:09:02.434Z"
+    },
+    {
+      "firmId": "yoon-yang",
+      "title": "「에이전틱 AI 개인정보 처리 안내서」의 쟁점과 기업 대응 과제",
+      "url": "https://yoonyang.com/kor/insights/newsletter/15510",
+      "language": "ko",
+      "summary_ko": "개인정보보호위원회가 발간한 「에이전틱 AI 개인정보 처리 안내서」는 AI 에이전트의 자율 실행과 관계없이 사업자가 지위에 따른 책임을 진다는 점을 명시합니다. 에이전트를 개발·도입한 기업은 접근 범위와 메모리 관리, 위험별 승인 통제 등 현행 개인정보 보호법 준수 여부를 점검해야 합니다. 향후 관련 조사 및 분쟁의 기준이 될 수 있으므로, 기업은 의무 이행 증빙을 갖추고 처리방침을 정비해야 합니다.",
+      "summaryConfidence": "high",
+      "summaryModel": "gemini-2.5-flash",
+      "summarizedAt": "2026-12-31T19:09:02.434Z"
     }
   ]
 }
